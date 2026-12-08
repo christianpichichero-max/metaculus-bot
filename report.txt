@@ -1,7 +1,6 @@
 380 log lines | 380 unique questions
 fetching 380 posts...
-first pass: 33 fetch failures — cooling down 30s and retrying those...
-WARNING: 2 of 380 posts could not be fetched (rate limit/error). Report is INCOMPLETE — resolved.jsonl NOT overwritten; re-run.
+first pass: 29 fetch failures — cooling down 30s and retrying those...
 
 RESOLVED binary: 185 | Brier 0.1757 (lower=better, 0.25=coinflip) | LogLoss 0.5344
 
@@ -17,11 +16,13 @@ Reliability (predicted bucket vs actual yes-rate):
   80- 90% | n=  7 | actual 71%
   90-100% | n=  4 | actual 100%
 
-RESOLVED multiple-choice: 30 | avg ln p(winner) -1.421 | multiclass Brier 0.7214
+RESOLVED multiple-choice: 31 | avg ln p(winner) -1.397 | multiclass Brier 0.7095
 
-RESOLVED numeric/discrete/date: 135 | P10-P90 coverage 81% (target ~80%) | P2.5-P97.5 coverage 92% (target ~95%) | beyond-declared-tails: 6
+RESOLVED numeric/discrete/date: 138 | P10-P90 coverage 81% (target ~80%) | P2.5-P97.5 coverage 92% (target ~95%) | beyond-declared-tails: 6
 
-OFFICIAL scores captured on 350 question(s): SPOT PEER total = 183.90 (prize share ∝ max(0, total)²)
+OFFICIAL scores captured on 354 question(s): SPOT PEER total = 217.08 (prize share ∝ max(0, total)²)
+
+Wrote data/resolved.jsonl (354 resolved) — the ground-truth that gates every change.
 
 SUPERVISOR SHADOW A/B (46 resolved fired-questions):
   geo-odds (submitted)        Brier: 0.2266
